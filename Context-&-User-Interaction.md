@@ -4,8 +4,7 @@ Welcome to the BlokTech wiki!
 ## 1 Competitor analysis
 Als je dating apps met elkaar vergelijkt zie je verschillende doelen en stijlen. Zo zijn er dating apps die heel diep ingaan op hoe mensen zijn en andere apps zijn juist wat vlotter in gebruik. 
 Over het algemeen hebben de dating apps één doel gemeen, dat is mensen koppelen.
-Je kan bijvoorbeeld bij tinder snel en gemakkelijk swipen, je ziet een naam foto en leeftijd and daarmee bepaal je of je interesse hebt, eventueel kan je nog een kleine beschrijving lezen. Je hebt ook websites als lexa of inner circle die wat serieuzer zijn dan tinder, vaak zijn wat serieuzere sites betaalt d.m.v een abonnement. Wat sommige sites missen is wat persoonlijks zoals favoriete muziek of games, dit zegt wat over mensen ipv leeftijd en dan een afbeelding.
-
+Je kan bijvoorbeeld bij tinder snel en gemakkelijk swipen, je ziet een naam foto en leeftijd and daarmee bepaal je of je interesse hebt, eventueel kan je nog een kleine beschrijving lezen. Je hebt ook websites als lexa of inner circle die wat serieuzer zijn dan tinder, vaak zijn wat serieuzere sites betaalt d.m.v een abonnement. Wat sommige sites missen is wat persoonlijks zoals favoriete muziek of games, dit zegt wat over mensen ipv leeftijd en dan een afbeelding. De huidige datingsites gebruiken over het algemeen een free en/of premiums systeem, het premium systeem heeft meer functionaliteiten en levert meer matches op. Dit is dan ook het verdienmodel van de websites. Ze doen dit op slimme manieren waardoor mensen gelokt worden maandelijks geld te betalen.
 ## 2 Define user intentions
 De user intentions zijn looking for a date en looking for a long-term serious relationship. 
 Het hoofddoel is mensen koppelen en dat er een kans bestaat op een long-term serious relationship. 
