@@ -41,4 +41,7 @@ Wanneer ik op zoek ben naar matches wil ik relevante resultaten zien zodat ik ma
 ![Persona2 tech_Student](https://user-images.githubusercontent.com/43336468/56675328-20b30a00-66bc-11e9-9604-eb69971e4522.jpg)
 ![Persona tech](https://user-images.githubusercontent.com/43336468/56675329-214ba080-66bc-11e9-9148-e4674547d000.jpg)
 
+## 1e wireframes
+
+![wireframes0 1](https://user-images.githubusercontent.com/43336468/56740698-b78dce00-6771-11e9-86c9-d059ed313091.jpg)
 
