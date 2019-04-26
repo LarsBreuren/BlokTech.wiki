@@ -37,6 +37,11 @@ Wanneer ik online ben wil ik mijn laatst ontvangen berichten lezen zodat ik kan 
 
 Wanneer ik op zoek ben naar matches wil ik relevante resultaten zien zodat ik makkelijker goede matches kan vinden.
 
+Wanneer ik mijn profiel aanmaak wil ik veel details kunnen invullen zodat ik relevante matches krijg.
+
+
+Wanneer 
+
 ## Persona's
 ![Persona2 tech_Student](https://user-images.githubusercontent.com/43336468/56675328-20b30a00-66bc-11e9-9604-eb69971e4522.jpg)
 ![Persona tech](https://user-images.githubusercontent.com/43336468/56675329-214ba080-66bc-11e9-9148-e4674547d000.jpg)
