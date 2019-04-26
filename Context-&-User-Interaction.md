@@ -33,7 +33,7 @@ All the time:
 ![moodboard tech](https://user-images.githubusercontent.com/43336468/56675283-037e3b80-66bc-11e9-9129-be5107bfbf3e.jpg)
 
 ## 8 Job stories
-Wanneer ik online ben wil ik mijn laatst ontvangen berichten lezen zodat ik kan chatten met mijn matches.
+Wanneer ik online ben wil ik pop ups krijgen van berichten/likes zodat ik kan chatten met mijn matches.
 
 Wanneer ik op zoek ben naar matches wil ik relevante resultaten zien zodat ik makkelijker goede matches kan vinden.
 
