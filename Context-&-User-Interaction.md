@@ -39,6 +39,8 @@ Wanneer ik op zoek ben naar matches wil ik relevante resultaten zien zodat ik ma
 
 Wanneer ik mijn profiel aanmaak wil ik veel details kunnen invullen zodat ik relevante matches krijg.
 
+Wanneer ik iemand gevonden heb die ik wil matchen wil ik deze persoon kunnen benaderen zodat er mogelijk een match kan ontstaan.
+
 
 Wanneer 
 
