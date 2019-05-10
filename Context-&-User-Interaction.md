@@ -33,16 +33,13 @@ All the time:
 ![moodboard tech](https://user-images.githubusercontent.com/43336468/56675283-037e3b80-66bc-11e9-9129-be5107bfbf3e.jpg)
 
 ## 8 Job stories
-Wanneer ik online ben wil ik pop ups krijgen van berichten/likes zodat ik kan chatten met mijn matches.
+Wanneer ik mijn profiel aanmaak wil ik diverse details kunnen toevoegen zodat ik meer kans heb op een match met dezelfde interesses. 
 
-Wanneer ik op zoek ben naar matches wil ik relevante resultaten zien zodat ik makkelijker goede matches kan vinden.
+Wanneer ik op zoek ben naar een match wil ik kunnen filteren op afstand en/of relevantie om een goede match te kunnen vinden.
 
-Wanneer ik mijn profiel aanmaak wil ik veel details kunnen invullen zodat ik relevante matches krijg.
+Wanneer ik een match heb met iemand wil ik op de hoogte gesteld worden zodat ik een gesprek kan aangaan met diegene.
 
-Wanneer ik iemand gevonden heb die ik wil matchen wil ik deze persoon kunnen benaderen zodat er mogelijk een match kan ontstaan.
-
-
-Wanneer 
+Wanneer ik op zoek ben naar een match wil ik zoveel mogelijk details over die persoon kunnen lezen zodat ik goed kan bepalen of deze persoon bij mij past.
 
 ## Persona's
 ![Persona2 tech_Student](https://user-images.githubusercontent.com/43336468/56675328-20b30a00-66bc-11e9-9604-eb69971e4522.jpg)
